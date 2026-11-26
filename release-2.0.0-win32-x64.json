@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "platform": "win32-x64",
+  "publishedAt": "2026-11-26T14:27:43.985Z",
+  "notes": "CodeType 2.0.0: three deep tracks (Python, JavaScript, Go), 8 modules and 2 projects each, line notes, exercises and project checklists",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.0.0/CodeType-2.0.0-win-x64-setup.exe",
+  "sha256": "e293a7e9a96ae141b97d23ec660dc14f6a1f4da936c4c6c9a7f22fafcd0f4e6b",
+  "size": 112385936,
+  "signature": "75hEVM8CjjdEIhz3cn7BfyNNhvoR6GJQZuecxNgk62ZI3GRyCUE/WCz4wqJF56wl0eH8jwlS0XYSBsunYp47Cw=="
+}

@@ -1,0 +1,10 @@
+{
+  "version": "2.1.0",
+  "platform": "win32-x64",
+  "publishedAt": "2026-11-26T15:41:57.415Z",
+  "notes": "CodeType 2.1.0: quality pass — copy code, search/review in the learning path, clearer project unlocking, static multilingual site and automated audits",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0-win-x64-setup.exe",
+  "sha256": "3868a1c2da9f8879890716906109407877e450dd24591cc8da86fb37056dd580",
+  "size": 112386898,
+  "signature": "RI9Df1uZ3gyy6XcN69jLR1wo5dIr5XlsPY2vjSVAXESQLV9PAiicZ/Evntz4a5JnAO6hkw3Nilo+kOUoEbJ2BQ=="
+}

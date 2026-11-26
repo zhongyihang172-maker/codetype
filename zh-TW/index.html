@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-TW" class="no-js" data-codetype-lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110f">
+  <meta name="description" id="metaDescription" content="CodeType 2.1：Python、JavaScript、Go 三條深課主線，每門 8 個模組 + 2 個專案，逐行註解、練習、里程碑驗收。">
+  <meta name="robots" content="index, follow">
+  <title>CodeType 2.1 — 從入門到專案</title>
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../site.css">
+  <script src="../i18n.js" defer></script>
+  <script src="../site.js" defer></script>
+<link rel="canonical" href="https://zhongyihang172-maker.github.io/codetype/zh-TW/"><link rel="alternate" hreflang="zh-CN" href="https://zhongyihang172-maker.github.io/codetype/"><link rel="alternate" hreflang="zh-TW" href="https://zhongyihang172-maker.github.io/codetype/zh-TW/"><link rel="alternate" hreflang="en" href="https://zhongyihang172-maker.github.io/codetype/en/"><link rel="alternate" hreflang="ja" href="https://zhongyihang172-maker.github.io/codetype/ja/"><link rel="alternate" hreflang="ko" href="https://zhongyihang172-maker.github.io/codetype/ko/"><link rel="alternate" hreflang="es" href="https://zhongyihang172-maker.github.io/codetype/es/"><link rel="alternate" hreflang="fr" href="https://zhongyihang172-maker.github.io/codetype/fr/"><link rel="alternate" hreflang="de" href="https://zhongyihang172-maker.github.io/codetype/de/"><link rel="alternate" hreflang="x-default" href="https://zhongyihang172-maker.github.io/codetype/"><meta property="og:type" content="website"><meta property="og:title" content="CodeType 2.1 — 從入門到專案"><meta property="og:description" content="CodeType 2.1：Python、JavaScript、Go 三條深課主線，每門 8 個模組 + 2 個專案，逐行註解、練習、里程碑驗收。"><meta property="og:url" content="https://zhongyihang172-maker.github.io/codetype/zh-TW/"><meta property="og:image" content="https://zhongyihang172-maker.github.io/codetype/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CodeType 2.1 — from zero to project"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CodeType 2.1 — 從入門到專案"><meta name="twitter:description" content="CodeType 2.1：Python、JavaScript、Go 三條深課主線，每門 8 個模組 + 2 個專案，逐行註解、練習、里程碑驗收。"><meta name="twitter:image" content="https://zhongyihang172-maker.github.io/codetype/assets/og.png"></head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到主要內容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="CodeType">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span class="brand-text"><strong>CodeType</strong><small>CODE TYPING TRAINER</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#why" data-i18n="nav.why">為什麼做深</a>
+        <a href="#curriculum" data-i18n="nav.curriculum">課程</a>
+        <a href="#download" data-i18n="nav.download">下載</a>
+      </nav>
+      <div class="header-actions">
+        <label class="lang-picker">
+          <span class="sr-only" data-i18n="lang.label">語言</span>
+          <select id="languageSelect" aria-label="Language">
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW" selected>繁體中文</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </label>
+        <a class="header-cta" href="#download"><span data-i18n="header.cta">下載 2.1.0</span> <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><i class="eyebrow-dot" aria-hidden="true"></i><span data-i18n="hero.eyebrow">2.1 · 三條深課主線</span></span>
+          <h1>不只教你敲程式碼<br><em>帶你做到專案</em></h1><p class="hero-lead" data-i18n="hero.lead">Python、JavaScript、Go 三條主線，每門 8 個模組 + 2 個專案。逐行註解、48 道小測、24 個練習，從語法一路走到可驗收的作品。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download"><span data-i18n="hero.primary">下載 2.1.0</span> <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#curriculum" data-i18n="hero.secondary">看課程結構</a>
+          </div>
+          <div class="hero-stats" aria-label="CodeType 2.1">
+            <span><b>3</b> <span data-i18n="hero.stat.tracks">條深課主線</span></span>
+            <span><b>24</b> <span data-i18n="hero.stat.modules">個模組</span></span>
+            <span><b>6</b> <span data-i18n="hero.stat.projects">個專案</span></span>
+            <span><b>48</b> <span data-i18n="hero.stat.quizzes">道小測</span></span>
+          </div>
+        </div>
+
+        <div class="hero-code reveal" aria-label="CodeType line notes">
+          <div class="code-window-bar">
+            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="window-file">greet.py</span>
+            <span class="window-badge" data-i18n="hero.badge">逐行註解</span>
+          </div>
+          <div class="annotated-code">
+            <div class="code-row"><span class="code-num">01</span><code>def greet(name):</code><span class="code-note"><i>#</i> <span data-i18n="hero.note1">定義一個函式，name 是它需要的材料。</span></span></div>
+            <div class="code-row"><span class="code-num">02</span><code>    return f"Hello, {name}!"</code><span class="code-note"><i>#</i> <span data-i18n="hero.note2">把一句問候交回給呼叫它的地方。</span></span></div>
+            <div class="code-row"><span class="code-num">03</span><code>for user in ["ada", "grace"]:</code><span class="code-note"><i>#</i> <span data-i18n="hero.note3">迴圈：把兩個名字依次取出來。</span></span></div>
+            <div class="code-row"><span class="code-num">04</span><code>    print(greet(user))</code><span class="code-note"><i>#</i> <span data-i18n="hero.note4">呼叫函式，把結果顯示到螢幕上。</span></span></div>
+          </div>
+          <div class="code-window-foot"><span data-i18n="hero.flow1">先看懂</span><b>→</b><span data-i18n="hero.flow2">再敲一遍</span><b>→</b><span data-i18n="hero.flow3">最後小測</span></div>
+        </div>
+      </div>
+
+      <div class="wrap trust-strip reveal">
+        <span><i class="trust-icon" aria-hidden="true">01</i><b data-i18n="trust.local.title">完全本機</b> <span data-i18n="trust.local.body">不上傳程式碼和成績</span></span>
+        <span><i class="trust-icon" aria-hidden="true">02</i><b data-i18n="trust.notes.title">逐行註解</b> <span data-i18n="trust.notes.body">用註解符號解釋每一行</span></span>
+        <span><i class="trust-icon" aria-hidden="true">03</i><b data-i18n="trust.projects.title">專案驗收</b> <span data-i18n="trust.projects.body">里程碑，不是複製貼上</span></span>
+        <span><i class="trust-icon" aria-hidden="true">04</i><b data-i18n="trust.lang.title">12 門語言</b> <span data-i18n="trust.lang.body">深課 3 條，其餘用於片段訓練</span></span>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="why.eyebrow">WHY DEEP // 2.1</span>
+          <h2 data-i18n="why.title">不鋪 12 門課，只把 3 門講透</h2>
+          <p data-i18n="why.lead">「什麼都學一點」最容易停在語法。2.1 把課程砍到三條主線，每門都必須經過概念、程式碼、練習、專案四關。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"></path><path d="m7 15 4-4 3 3 5-7"></path></svg></div>
+            <span class="feature-kicker">DEPTH FIRST</span>
+            <h3 data-i18n="why.deep.title">一條線走到底</h3>
+            <p data-i18n="why.deep.body">Python、JavaScript、Go 各 8 個模組，從變數、控制流、函式，到檔案、錯誤、測試、工程化，最後交付專案。</p>
+            <div class="feature-tag" data-i18n="why.deep.tag">8 模組 × 3 條線 · 不是語法清單</div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v16H5z"></path><path d="M8 8h8M8 12h5M8 16h7"></path></svg></div>
+            <span class="feature-kicker">PRACTICE FIRST</span>
+            <h3 data-i18n="why.practice.title">每課都有輸出</h3>
+            <p data-i18n="why.practice.body">概念之後立刻讀程式碼、看逐行註解、做兩道檢索題，再完成一道選擇/填空/Parsons 排序練習。看懂不算完成。</p>
+            <div class="feature-tag" data-i18n="why.practice.tag">48 道小測 · 24 個練習</div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"></path><path d="m9 12 2 2 4-4"></path></svg></div>
+            <span class="feature-kicker">PROJECT FIRST</span>
+            <h3 data-i18n="why.project.title">專案有驗收</h3>
+            <p data-i18n="why.project.body">6 個專案都有需求、起始程式碼、里程碑和驗收條件。做完不是「我覺得會了」，而是每一項都能勾選通過。</p>
+            <div class="feature-tag" data-i18n="why.project.tag">6 個專案 · 30+ 里程碑</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section learn-section" id="curriculum">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="curriculum.eyebrow">CURRICULUM // 從入門到專案</span>
+          <h2 data-i18n="curriculum.title">三條主線，都是一條完整路</h2>
+          <p data-i18n="curriculum.lead">先選一條。每門都有 8 個模組、2 個專案，完成後你能拿出一個真正執行過的作品。</p>
+        </div>
+        <div class="curriculum-grid">
+          <article class="curriculum-card is-python reveal">
+            <div class="curriculum-head"><span class="curriculum-lang">Python</span><span class="curriculum-count" data-i18n="track.meta">8 模組 · 2 專案</span></div>
+            <h3 data-i18n="track.python.tagline">從第一行 print 到能交付的命令列專案</h3>
+            <p data-i18n="track.python.outcome">學完能獨立寫腳本、處理檔案與 JSON、寫測試，並完成一個記帳本 CLI。</p>
+            <div class="curriculum-tags"><span>CLI</span><span>JSON</span><span>pytest</span><span data-i18n="track.project">專案驗收</span></div>
+          </article>
+          <article class="curriculum-card is-javascript reveal">
+            <div class="curriculum-head"><span class="curriculum-lang">JavaScript</span><span class="curriculum-count" data-i18n="track.meta">8 模組 · 2 專案</span></div>
+            <h3 data-i18n="track.javascript.tagline">從值、函式到能展示的非同步儀表板</h3>
+            <p data-i18n="track.javascript.outcome">學完能寫互動頁面、處理非同步請求和狀態，並完成一個可展示的儀表板。</p>
+            <div class="curriculum-tags"><span>DOM</span><span>fetch</span><span>async</span><span data-i18n="track.project">專案驗收</span></div>
+          </article>
+          <article class="curriculum-card is-go reveal">
+            <div class="curriculum-head"><span class="curriculum-lang">Go</span><span class="curriculum-count" data-i18n="track.meta">8 模組 · 2 專案</span></div>
+            <h3 data-i18n="track.go.tagline">從套件和型別到並行 HTTP 工具</h3>
+            <p data-i18n="track.go.outcome">學完能寫有錯誤處理、測試和並行控制的 Go CLI，並完成 URL 健康檢查器。</p>
+            <div class="curriculum-tags"><span>goroutine</span><span>HTTP</span><span>testing</span><span data-i18n="track.project">專案驗收</span></div>
+          </article>
+        </div>
+        <p class="curriculum-note reveal" data-i18n="curriculum.note">其他 9 門語言保留為訓練片段和語言地圖，不再假裝每門都有完整課程。先把一條線走完。</p>
+
+        <div class="shot-grid">
+          <figure class="shot-card reveal">
+            <div class="shot-frame"><img src="../assets/academy.webp" alt="CodeType 2.1 learning path" width="1200" height="798" loading="lazy" decoding="async"></div>
+            <figcaption data-i18n="shot.path.caption">路線：8 個模組、2 個專案，完成前一模組才解鎖下一模組</figcaption>
+          </figure>
+          <figure class="shot-card reveal">
+            <div class="shot-frame"><img src="../assets/module.webp" alt="CodeType 2.1 line notes" width="1200" height="798" loading="lazy" decoding="async"></div>
+            <figcaption data-i18n="shot.module.caption">每課：概念、程式碼、逐行註解、小測和動手練習</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">DOWNLOAD // 2.1.0</span>
+          <h2 data-i18n="download.title">下載 CodeType 2.1</h2>
+          <p data-i18n="download.lead">Windows / Linux 自帶執行環境，不需要瀏覽器；瀏覽器包適合先試。三條主線、三檔課程，裝好就能離線學。</p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card is-primary" data-os="win">
+            <div class="download-top"><div class="os-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4v7H3V5.5Zm8.5-1.7L21 2.5V11h-9.5V3.8ZM3 12.5h7.5v7L3 18.5v-6Zm8.5 0H21v8.5l-9.5-1.3v-7.2Z"></path></svg></div><span class="os-badge" data-i18n="download.badge">你的系統</span></div>
+            <h3 data-i18n="download.win.name">Windows x64</h3>
+            <p data-i18n="download.win.desc">雙擊安裝，裝到使用者目錄，不需要管理員權限。未做商業簽章，首次執行可能提示未知發行者。</p>
+            <a class="download-btn" href="https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0-win-x64-setup.exe" download><span data-i18n="download.win.button">下載安裝檔</span> <span aria-hidden="true">↓</span></a>
+            <div class="file-line"><span data-i18n="download.win.meta">Windows 10/11 · x64 · 108 MB</span><button class="copy-btn" type="button" data-copy="3868a1c2da9f8879890716906109407877e450dd24591cc8da86fb37056dd580" data-i18n="download.copy">複製 SHA</button></div>
+          </article>
+          <article class="download-card" data-os="linux">
+            <div class="download-top"><div class="os-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="m7 9 3 3-3 3M12.5 15H17"></path></svg></div><span class="os-badge" data-i18n="download.badge">你的系統</span></div>
+            <h3 data-i18n="download.linux.name">Linux x64</h3>
+            <p>解壓後執行 <code>./install.sh</code>，安裝到使用者目錄，不需要 root。資料在 <code>~/.config/CodeType</code>。</p><a class="download-btn" href="https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0-linux-x64.tar.gz" download><span data-i18n="download.linux.button">下載 Linux 包</span> <span aria-hidden="true">↓</span></a>
+            <div class="file-line"><span data-i18n="download.linux.meta">Linux x86_64 · 117.6 MB</span><button class="copy-btn" type="button" data-copy="237e5cbd6a9e95c009083ba0c1e20a63bbbf9ab4887d9c658f4afd110ef5bf0a" data-i18n="download.copy">複製 SHA</button></div>
+          </article>
+          <article class="download-card" data-os="web">
+            <div class="download-top"><div class="os-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3.5 9h17M3.5 15h17M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></div><span class="os-badge" data-i18n="download.web.badge">輕量試玩</span></div>
+            <h3 data-i18n="download.web.name">瀏覽器包</h3>
+            <p data-i18n="download.web.desc">解壓後用現有 Chrome / Edge 開啟。適合先體驗，但沒有原生安裝和自動更新；認真學建議裝桌面版。</p>
+            <a class="download-btn" href="https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0.zip" download><span data-i18n="download.web.button">下載瀏覽器包</span> <span aria-hidden="true">↓</span></a>
+            <div class="file-line"><span data-i18n="download.web.meta">跨平台 · 512 KB</span><button class="copy-btn" type="button" data-copy="74f0bf100320c0afd6a82b80fcea533f368784a967b500ce193eb09a899869f4" data-i18n="download.copy">複製 SHA</button></div>
+          </article>
+        </div>
+        <div class="download-foot reveal">
+          <p data-i18n="download.note">每個檔案都提供 SHA-256；更新包使用 Ed25519 簽章 + SHA-256 驗證。Windows 安裝檔沒有商業程式碼簽章，SmartScreen 提示屬於正常現象。</p>
+          <span class="service-pill" id="serviceStatus"><i aria-hidden="true"></i><span data-i18n="download.online">下載服務線上</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section update-section" id="update">
+      <div class="wrap update-panel reveal">
+        <div class="update-copy">
+          <span class="eyebrow" data-i18n="update.eyebrow">UPDATE // 已安裝舊版？</span>
+          <h2 data-i18n="update.title">不用重新找連結</h2>
+          <p data-i18n="update.body">開啟 CodeType 點右上角「更新」。如果舊版的更新來源被網路攔截，直接下載 2.1.0 覆蓋安裝，成績和課程進度都會保留。</p>
+        </div>
+        <div class="update-steps">
+          <div><span>01</span><p data-i18n="update.step1">開啟應用程式，右上角點「更新」。</p></div>
+          <div><span>02</span><p data-i18n="update.step2">下載完成後依提示安裝。</p></div>
+          <div><span>03</span><p data-i18n="update.step3">資料留在本機，不需要重新開始。</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand"><span class="brand-mark" aria-hidden="true">&gt;_</span><div><strong>CodeType</strong><small data-i18n="footer.tagline">從入門到專案</small></div></div>
+      <div class="footer-meta"><a href="https://github.com/zhongyihang172-maker/codetype" rel="noopener">GitHub</a><span data-i18n="footer.meta1">2.1.0 · 本機離線 · 3 條深課主線</span><span data-i18n="footer.meta2">成績與進度只保存在本機</span></div>
+    </div>
+  </footer>
+
+  <noscript><div class="noscript-note" data-i18n="noscript">下載連結不需要 JavaScript；沒有翻譯或動畫不影響下載。</div></noscript>
+</body>
+</html>

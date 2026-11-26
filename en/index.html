@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" class="no-js" data-codetype-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07110f">
+  <meta name="description" id="metaDescription" content="CodeType 2.1: three deep tracks in Python, JavaScript and Go. Each has 8 modules and 2 projects, line-by-line notes, exercises and milestone checks.">
+  <meta name="robots" content="index, follow">
+  <title>CodeType 2.1 — From zero to project</title>
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../site.css">
+  <script src="../i18n.js" defer></script>
+  <script src="../site.js" defer></script>
+<link rel="canonical" href="https://zhongyihang172-maker.github.io/codetype/en/"><link rel="alternate" hreflang="zh-CN" href="https://zhongyihang172-maker.github.io/codetype/"><link rel="alternate" hreflang="zh-TW" href="https://zhongyihang172-maker.github.io/codetype/zh-TW/"><link rel="alternate" hreflang="en" href="https://zhongyihang172-maker.github.io/codetype/en/"><link rel="alternate" hreflang="ja" href="https://zhongyihang172-maker.github.io/codetype/ja/"><link rel="alternate" hreflang="ko" href="https://zhongyihang172-maker.github.io/codetype/ko/"><link rel="alternate" hreflang="es" href="https://zhongyihang172-maker.github.io/codetype/es/"><link rel="alternate" hreflang="fr" href="https://zhongyihang172-maker.github.io/codetype/fr/"><link rel="alternate" hreflang="de" href="https://zhongyihang172-maker.github.io/codetype/de/"><link rel="alternate" hreflang="x-default" href="https://zhongyihang172-maker.github.io/codetype/"><meta property="og:type" content="website"><meta property="og:title" content="CodeType 2.1 — From zero to project"><meta property="og:description" content="CodeType 2.1: three deep tracks in Python, JavaScript and Go. Each has 8 modules and 2 projects, line-by-line notes, exercises and milestone checks."><meta property="og:url" content="https://zhongyihang172-maker.github.io/codetype/en/"><meta property="og:image" content="https://zhongyihang172-maker.github.io/codetype/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CodeType 2.1 — from zero to project"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="CodeType 2.1 — From zero to project"><meta name="twitter:description" content="CodeType 2.1: three deep tracks in Python, JavaScript and Go. Each has 8 modules and 2 projects, line-by-line notes, exercises and milestone checks."><meta name="twitter:image" content="https://zhongyihang172-maker.github.io/codetype/assets/og.png"></head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="CodeType">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span class="brand-text"><strong>CodeType</strong><small>CODE TYPING TRAINER</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#why" data-i18n="nav.why">Why deep</a>
+        <a href="#curriculum" data-i18n="nav.curriculum">Curriculum</a>
+        <a href="#download" data-i18n="nav.download">Download</a>
+      </nav>
+      <div class="header-actions">
+        <label class="lang-picker">
+          <span class="sr-only" data-i18n="lang.label">Language</span>
+          <select id="languageSelect" aria-label="Language">
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="en" selected>English</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </label>
+        <a class="header-cta" href="#download"><span data-i18n="header.cta">Get 2.1.0</span> <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><i class="eyebrow-dot" aria-hidden="true"></i><span data-i18n="hero.eyebrow">2.1 · THREE DEEP TRACKS</span></span>
+          <h1>Don't just type code<br><em>Build real projects</em></h1><p class="hero-lead" data-i18n="hero.lead">Three tracks: Python, JavaScript, and Go. Each has 8 modules and 2 projects. Line-by-line notes, 48 quizzes, and 24 exercises take you from syntax to a project you can verify.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download"><span data-i18n="hero.primary">Download 2.1.0</span> <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#curriculum" data-i18n="hero.secondary">See the curriculum</a>
+          </div>
+          <div class="hero-stats" aria-label="CodeType 2.1">
+            <span><b>3</b> <span data-i18n="hero.stat.tracks">deep tracks</span></span>
+            <span><b>24</b> <span data-i18n="hero.stat.modules">modules</span></span>
+            <span><b>6</b> <span data-i18n="hero.stat.projects">projects</span></span>
+            <span><b>48</b> <span data-i18n="hero.stat.quizzes">quizzes</span></span>
+          </div>
+        </div>
+
+        <div class="hero-code reveal" aria-label="CodeType line notes">
+          <div class="code-window-bar">
+            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="window-file">greet.py</span>
+            <span class="window-badge" data-i18n="hero.badge">Line notes</span>
+          </div>
+          <div class="annotated-code">
+            <div class="code-row"><span class="code-num">01</span><code>def greet(name):</code><span class="code-note"><i>#</i> <span data-i18n="hero.note1">Define a function; name is the input it needs.</span></span></div>
+            <div class="code-row"><span class="code-num">02</span><code>    return f"Hello, {name}!"</code><span class="code-note"><i>#</i> <span data-i18n="hero.note2">Hand a greeting back to whoever called it.</span></span></div>
+            <div class="code-row"><span class="code-num">03</span><code>for user in ["ada", "grace"]:</code><span class="code-note"><i>#</i> <span data-i18n="hero.note3">Loop: take each of the two names in turn.</span></span></div>
+            <div class="code-row"><span class="code-num">04</span><code>    print(greet(user))</code><span class="code-note"><i>#</i> <span data-i18n="hero.note4">Call the function and print the result.</span></span></div>
+          </div>
+          <div class="code-window-foot"><span data-i18n="hero.flow1">Read it</span><b>→</b><span data-i18n="hero.flow2">Type it</span><b>→</b><span data-i18n="hero.flow3">Quiz it</span></div>
+        </div>
+      </div>
+
+      <div class="wrap trust-strip reveal">
+        <span><i class="trust-icon" aria-hidden="true">01</i><b data-i18n="trust.local.title">Fully local</b> <span data-i18n="trust.local.body">No code or scores uploaded</span></span>
+        <span><i class="trust-icon" aria-hidden="true">02</i><b data-i18n="trust.notes.title">Line notes</b> <span data-i18n="trust.notes.body">Every line explained in plain words</span></span>
+        <span><i class="trust-icon" aria-hidden="true">03</i><b data-i18n="trust.projects.title">Project checks</b> <span data-i18n="trust.projects.body">Milestones, not copy-paste</span></span>
+        <span><i class="trust-icon" aria-hidden="true">04</i><b data-i18n="trust.lang.title">12 languages</b> <span data-i18n="trust.lang.body">3 deep tracks; the rest for drills</span></span>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="why.eyebrow">WHY DEEP // 2.1</span>
+          <h2 data-i18n="why.title">Stop touring 12 languages. Master 3.</h2>
+          <p data-i18n="why.lead">“A little of everything” usually stops at syntax. 2.1 cuts the curriculum to three tracks, each passing through concepts, code, practice, and a project.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"></path><path d="m7 15 4-4 3 3 5-7"></path></svg></div>
+            <span class="feature-kicker">DEPTH FIRST</span>
+            <h3 data-i18n="why.deep.title">One path, all the way</h3>
+            <p data-i18n="why.deep.body">Python, JavaScript and Go each have 8 modules: variables, control flow, functions, files, errors, tests, engineering, then a project.</p>
+            <div class="feature-tag" data-i18n="why.deep.tag">8 modules × 3 tracks · Not a syntax list</div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v16H5z"></path><path d="M8 8h8M8 12h5M8 16h7"></path></svg></div>
+            <span class="feature-kicker">PRACTICE FIRST</span>
+            <h3 data-i18n="why.practice.title">Every lesson produces something</h3>
+            <p data-i18n="why.practice.body">Read the concept, inspect the code and line notes, answer two retrieval questions, then finish a choice, fill-in or Parsons exercise. Understanding alone does not count.</p>
+            <div class="feature-tag" data-i18n="why.practice.tag">48 quizzes · 24 exercises</div>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7v5c0 5 3.5 8 8 9 4.5-1 8-4 8-9V7l-8-4Z"></path><path d="m9 12 2 2 4-4"></path></svg></div>
+            <span class="feature-kicker">PROJECT FIRST</span>
+            <h3 data-i18n="why.project.title">Projects have acceptance checks</h3>
+            <p data-i18n="why.project.body">All 6 projects include requirements, starter code, milestones and acceptance criteria. Done is not “I think I get it”; every item is checked.</p>
+            <div class="feature-tag" data-i18n="why.project.tag">6 projects · 30+ milestones</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section learn-section" id="curriculum">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="curriculum.eyebrow">CURRICULUM // ZERO TO PROJECT</span>
+          <h2 data-i18n="curriculum.title">Three tracks. Each one a complete road.</h2>
+          <p data-i18n="curriculum.lead">Pick one. Each has 8 modules and 2 projects; finish with a real project you have run.</p>
+        </div>
+        <div class="curriculum-grid">
+          <article class="curriculum-card is-python reveal">
+            <div class="curriculum-head"><span class="curriculum-lang">Python</span><span class="curriculum-count" data-i18n="track.meta">8 modules · 2 projects</span></div>
+            <h3 data-i18n="track.python.tagline">From your first print to a CLI you can ship</h3>
+            <p data-i18n="track.python.outcome">Write scripts, handle files and JSON, add tests, and ship an expense-tracker CLI.</p>
+            <div class="curriculum-tags"><span>CLI</span><span>JSON</span><span>pytest</span><span data-i18n="track.project">Project checks</span></div>
+          </article>
+          <article class="curriculum-card is-javascript reveal">
+            <div class="curriculum-head"><span class="curriculum-lang">JavaScript</span><span class="curriculum-count" data-i18n="track.meta">8 modules · 2 projects</span></div>
+            <h3 data-i18n="track.javascript.tagline">From values and functions to a live async dashboard</h3>
+            <p data-i18n="track.javascript.outcome">Build interactive pages, handle async requests and state, and ship a dashboard you can show.</p>
+            <div class="curriculum-tags"><span>DOM</span><span>fetch</span><span>async</span><span data-i18n="track.project">Project checks</span></div>
+          </article>
+          <article class="curriculum-card is-go reveal">
+            <div class="curriculum-head"><span class="curriculum-lang">Go</span><span class="curriculum-count" data-i18n="track.meta">8 modules · 2 projects</span></div>
+            <h3 data-i18n="track.go.tagline">From packages and types to concurrent HTTP tools</h3>
+            <p data-i18n="track.go.outcome">Write Go CLIs with error handling, tests and concurrency, then ship a URL health checker.</p>
+            <div class="curriculum-tags"><span>goroutine</span><span>HTTP</span><span>testing</span><span data-i18n="track.project">Project checks</span></div>
+          </article>
+        </div>
+        <p class="curriculum-note reveal" data-i18n="curriculum.note">The other 9 languages remain as practice snippets and a language map; we no longer pretend each has a full course. Finish one track first.</p>
+
+        <div class="shot-grid">
+          <figure class="shot-card reveal">
+            <div class="shot-frame"><img src="../assets/academy.webp" alt="CodeType 2.1 learning path" width="1200" height="798" loading="lazy" decoding="async"></div>
+            <figcaption data-i18n="shot.path.caption">Path: 8 modules and 2 projects; finish a module to unlock the next</figcaption>
+          </figure>
+          <figure class="shot-card reveal">
+            <div class="shot-frame"><img src="../assets/module.webp" alt="CodeType 2.1 line notes" width="1200" height="798" loading="lazy" decoding="async"></div>
+            <figcaption data-i18n="shot.module.caption">Each lesson: concept, code, line notes, quiz and hands-on exercise</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">DOWNLOAD // 2.1.0</span>
+          <h2 data-i18n="download.title">Download CodeType 2.1</h2>
+          <p data-i18n="download.lead">Windows and Linux include the runtime; no browser needed. The browser build is for a quick try. Three tracks, three levels, offline once installed.</p>
+        </div>
+        <div class="download-grid">
+          <article class="download-card is-primary" data-os="win">
+            <div class="download-top"><div class="os-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4v7H3V5.5Zm8.5-1.7L21 2.5V11h-9.5V3.8ZM3 12.5h7.5v7L3 18.5v-6Zm8.5 0H21v8.5l-9.5-1.3v-7.2Z"></path></svg></div><span class="os-badge" data-i18n="download.badge">Your system</span></div>
+            <h3 data-i18n="download.win.name">Windows x64</h3>
+            <p data-i18n="download.win.desc">Double-click to install into your user folder; no admin required. Not commercially signed, so SmartScreen may warn on first launch.</p>
+            <a class="download-btn" href="https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0-win-x64-setup.exe" download><span data-i18n="download.win.button">Download installer</span> <span aria-hidden="true">↓</span></a>
+            <div class="file-line"><span data-i18n="download.win.meta">Windows 10/11 · x64 · 108 MB</span><button class="copy-btn" type="button" data-copy="3868a1c2da9f8879890716906109407877e450dd24591cc8da86fb37056dd580" data-i18n="download.copy">Copy SHA</button></div>
+          </article>
+          <article class="download-card" data-os="linux">
+            <div class="download-top"><div class="os-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="m7 9 3 3-3 3M12.5 15H17"></path></svg></div><span class="os-badge" data-i18n="download.badge">Your system</span></div>
+            <h3 data-i18n="download.linux.name">Linux x64</h3>
+            <p>Extract and run <code>./install.sh</code>; installs into your home directory, no root needed. Data lives in <code>~/.config/CodeType</code>.</p><a class="download-btn" href="https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0-linux-x64.tar.gz" download><span data-i18n="download.linux.button">Download Linux build</span> <span aria-hidden="true">↓</span></a>
+            <div class="file-line"><span data-i18n="download.linux.meta">Linux x86_64 · 117.6 MB</span><button class="copy-btn" type="button" data-copy="237e5cbd6a9e95c009083ba0c1e20a63bbbf9ab4887d9c658f4afd110ef5bf0a" data-i18n="download.copy">Copy SHA</button></div>
+          </article>
+          <article class="download-card" data-os="web">
+            <div class="download-top"><div class="os-icon" aria-hidden="true"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3.5 9h17M3.5 15h17M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg></div><span class="os-badge" data-i18n="download.web.badge">Quick try</span></div>
+            <h3 data-i18n="download.web.name">Browser build</h3>
+            <p data-i18n="download.web.desc">Unzip and open with Chrome or Edge. Good for a first look, but no native install or auto-update; use a desktop build for real study.</p>
+            <a class="download-btn" href="https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0.zip" download><span data-i18n="download.web.button">Download browser build</span> <span aria-hidden="true">↓</span></a>
+            <div class="file-line"><span data-i18n="download.web.meta">Cross-platform · 512 KB</span><button class="copy-btn" type="button" data-copy="74f0bf100320c0afd6a82b80fcea533f368784a967b500ce193eb09a899869f4" data-i18n="download.copy">Copy SHA</button></div>
+          </article>
+        </div>
+        <div class="download-foot reveal">
+          <p data-i18n="download.note">Every file has a SHA-256. Updates use Ed25519 signatures plus SHA-256 verification. The Windows installer is not commercially code-signed; a SmartScreen warning is expected.</p>
+          <span class="service-pill" id="serviceStatus"><i aria-hidden="true"></i><span data-i18n="download.online">Download service online</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section update-section" id="update">
+      <div class="wrap update-panel reveal">
+        <div class="update-copy">
+          <span class="eyebrow" data-i18n="update.eyebrow">UPDATE // ALREADY INSTALLED?</span>
+          <h2 data-i18n="update.title">No need to hunt for a link</h2>
+          <p data-i18n="update.body">Open CodeType and click “Update” in the top right. If the old update feed is blocked, install 2.1.0 over it; scores and course progress are preserved.</p>
+        </div>
+        <div class="update-steps">
+          <div><span>01</span><p data-i18n="update.step1">Open the app and click “Update”.</p></div>
+          <div><span>02</span><p data-i18n="update.step2">Download, then follow the installer.</p></div>
+          <div><span>03</span><p data-i18n="update.step3">Data stays on this machine; no restart from zero.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand"><span class="brand-mark" aria-hidden="true">&gt;_</span><div><strong>CodeType</strong><small data-i18n="footer.tagline">From zero to project</small></div></div>
+      <div class="footer-meta"><a href="https://github.com/zhongyihang172-maker/codetype" rel="noopener">GitHub</a><span data-i18n="footer.meta1">2.1.0 · offline · 3 deep tracks</span><span data-i18n="footer.meta2">Scores and progress stay on this machine</span></div>
+    </div>
+  </footer>
+
+  <noscript><div class="noscript-note" data-i18n="noscript">Downloads work without JavaScript; missing translation or animation does not affect them.</div></noscript>
+</body>
+</html>

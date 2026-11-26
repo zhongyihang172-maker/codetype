@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhongyihang172-maker.github.io/codetype/sitemap.xml
