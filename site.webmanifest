@@ -1,0 +1,26 @@
+{
+  "name": "CodeType",
+  "short_name": "CodeType",
+  "description": "Code typing trainer with deep Python, JavaScript and Go courses",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06100d",
+  "theme_color": "#06100d",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
