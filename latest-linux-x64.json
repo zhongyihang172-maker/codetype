@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "platform": "linux-x64",
-  "publishedAt": "2026-11-29T17:03:16.429Z",
-  "notes": "CodeType 2.3.0: single-source global icon, five app UI languages, copy/search/review",
-  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.3.0/CodeType-2.3.0-linux-x64.tar.gz",
-  "sha256": "b7b0600cf6eba2e592441a7b0c084999436ca795143abfe8386d3c3d6327ec37",
-  "size": 123347166,
-  "signature": "fJuk0WsmHAPK/ZAYAh8sVuoJFELZneGOKRo3G8ng70f03789IZoM9j963kQdm7CI2MFg4thFTcVYoys/mYvGDg=="
+  "publishedAt": "2026-11-29T17:20:53.117Z",
+  "notes": "CodeType 2.4.0: full English course content and English line notes; app UI languages zh-CN/zh-TW/en/ja/ko; global folded-C icon",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.4.0/CodeType-2.4.0-linux-x64.tar.gz",
+  "sha256": "bf71576d8f4be70e1a69464467b7e5ebf3e9351304f45abea79bb2e21e7e6951",
+  "size": 123381254,
+  "signature": "QFqzvMgWPUkE2F4W0ebzl6JJejBM8bHmwhG36lWf7rfqKLdv/5Ypqqd5TZqrbUVxQONUVcpbf4aHyslUcIuQAg=="
 }
