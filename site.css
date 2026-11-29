@@ -140,6 +140,7 @@ code {
 }
 
 .brand-mark {
+  object-fit: cover;
   display: grid;
   place-items: center;
   width: 36px;
@@ -1003,6 +1004,7 @@ code {
 }
 
 .footer-brand .brand-mark {
+  object-fit: cover;
   width: 30px;
   height: 30px;
   border-radius: 8px;
