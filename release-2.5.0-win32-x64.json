@@ -1,0 +1,10 @@
+{
+  "version": "2.5.0",
+  "platform": "win32-x64",
+  "publishedAt": "2026-11-29T17:37:53.990Z",
+  "notes": "CodeType 2.5.0: course content in zh-CN/zh-TW/en/ja/ko, matching line-note engines, global icon, copy/search/review",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.5.0/CodeType-2.5.0-win-x64-setup.exe",
+  "sha256": "59d29bb491526689bf7eea48dd29a830f81254e1f3600291922230815be5c119",
+  "size": 112705304,
+  "signature": "lXICtAVZopZ5Cex+tJQDMn15klr7db6+3SyvIOoCLGZB9Bd+CG+u5P6bbrTQS108j3q2bo0pK04nKpbd0rasDQ=="
+}
