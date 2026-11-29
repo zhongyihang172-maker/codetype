@@ -1,10 +1,10 @@
 {
-  "version": "2.2.0",
+  "version": "2.3.0",
   "platform": "win32-x64",
-  "publishedAt": "2026-11-29T14:55:07.178Z",
-  "notes": "CodeType 2.2.0: adjustable app UI languages (zh-CN/zh-TW/en/ja/ko), new keycap-C icon, copy/search/review learning tools",
-  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.2.0/CodeType-2.2.0-win-x64-setup.exe",
-  "sha256": "a66c83f0c6424af7e49b7300598e8f9250e8857abdbe51f5109c81a989f44dc3",
-  "size": 112504252,
-  "signature": "t66GUnhs90e/P2N2YxUc098AzDoQiSQfSrPROdK25rrCe732iCDolVquMxeNfiFf0/mLX0VFfHXUgICnes0vDg=="
+  "publishedAt": "2026-11-29T17:03:16.428Z",
+  "notes": "CodeType 2.3.0: single-source global icon, patched PE/setup icons, five app UI languages, copy/search/review",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.3.0/CodeType-2.3.0-win-x64-setup.exe",
+  "sha256": "d4e53412717fd9460c4b4b84daf665e6ca9ab15c5555b2cd0081ba654793225a",
+  "size": 112626480,
+  "signature": "CRwH9UvWzOtwgY3r8G9groaLk3HhF+yS1/HWvh3ZrPnQgZjVl4I63J4zqYaqbtirw4CfcUNN1OUoICjxkeVyDw=="
 }
