@@ -1,0 +1,10 @@
+{
+  "version": "2.3.0",
+  "platform": "win32-x64",
+  "publishedAt": "2026-11-29T17:03:16.428Z",
+  "notes": "CodeType 2.3.0: single-source global icon, patched PE/setup icons, five app UI languages, copy/search/review",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.3.0/CodeType-2.3.0-win-x64-setup.exe",
+  "sha256": "d4e53412717fd9460c4b4b84daf665e6ca9ab15c5555b2cd0081ba654793225a",
+  "size": 112626480,
+  "signature": "CRwH9UvWzOtwgY3r8G9groaLk3HhF+yS1/HWvh3ZrPnQgZjVl4I63J4zqYaqbtirw4CfcUNN1OUoICjxkeVyDw=="
+}
