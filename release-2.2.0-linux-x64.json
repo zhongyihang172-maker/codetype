@@ -1,0 +1,10 @@
+{
+  "version": "2.2.0",
+  "platform": "linux-x64",
+  "publishedAt": "2026-11-29T14:55:07.183Z",
+  "notes": "CodeType 2.2.0: adjustable app UI languages (zh-CN/zh-TW/en/ja/ko), new keycap-C icon, copy/search/review learning tools",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.2.0/CodeType-2.2.0-linux-x64.tar.gz",
+  "sha256": "e138fe5ff082a06031dad1733375e801a278cb54fe2fb19c1512e43d656a6b22",
+  "size": 123346000,
+  "signature": "2EoWNjvzeu/9Zg48qguqFXvropQOVEW3k2G2MEkY9mkLXTeSOjCPvY2+o0sMKDUe3pOTIQmuJiM2qNlMoDomDg=="
+}
