@@ -1,10 +1,10 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "platform": "linux-x64",
-  "publishedAt": "2026-11-26T15:41:57.426Z",
-  "notes": "CodeType 2.1.0: quality pass — copy code, search/review in the learning path, clearer project unlocking, static multilingual site and automated audits",
-  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.1.0/CodeType-2.1.0-linux-x64.tar.gz",
-  "sha256": "237e5cbd6a9e95c009083ba0c1e20a63bbbf9ab4887d9c658f4afd110ef5bf0a",
-  "size": 123293908,
-  "signature": "6uwgucg0BqCgPCv4mvKhlWxeQEa8kQimZ/0S0QPR94M9TlVt7epZUCUZBl2cMCroDlGwlBLzm2M75ioRs9uCBQ=="
+  "publishedAt": "2026-11-29T14:55:07.183Z",
+  "notes": "CodeType 2.2.0: adjustable app UI languages (zh-CN/zh-TW/en/ja/ko), new keycap-C icon, copy/search/review learning tools",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.2.0/CodeType-2.2.0-linux-x64.tar.gz",
+  "sha256": "e138fe5ff082a06031dad1733375e801a278cb54fe2fb19c1512e43d656a6b22",
+  "size": 123346000,
+  "signature": "2EoWNjvzeu/9Zg48qguqFXvropQOVEW3k2G2MEkY9mkLXTeSOjCPvY2+o0sMKDUe3pOTIQmuJiM2qNlMoDomDg=="
 }
