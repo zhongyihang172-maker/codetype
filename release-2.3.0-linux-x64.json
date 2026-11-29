@@ -1,0 +1,10 @@
+{
+  "version": "2.3.0",
+  "platform": "linux-x64",
+  "publishedAt": "2026-11-29T17:03:16.429Z",
+  "notes": "CodeType 2.3.0: single-source global icon, five app UI languages, copy/search/review",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.3.0/CodeType-2.3.0-linux-x64.tar.gz",
+  "sha256": "b7b0600cf6eba2e592441a7b0c084999436ca795143abfe8386d3c3d6327ec37",
+  "size": 123347166,
+  "signature": "fJuk0WsmHAPK/ZAYAh8sVuoJFELZneGOKRo3G8ng70f03789IZoM9j963kQdm7CI2MFg4thFTcVYoys/mYvGDg=="
+}
