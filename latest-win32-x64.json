@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "platform": "win32-x64",
-  "publishedAt": "2026-11-29T17:03:16.428Z",
-  "notes": "CodeType 2.3.0: single-source global icon, patched PE/setup icons, five app UI languages, copy/search/review",
-  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.3.0/CodeType-2.3.0-win-x64-setup.exe",
-  "sha256": "d4e53412717fd9460c4b4b84daf665e6ca9ab15c5555b2cd0081ba654793225a",
-  "size": 112626480,
-  "signature": "CRwH9UvWzOtwgY3r8G9groaLk3HhF+yS1/HWvh3ZrPnQgZjVl4I63J4zqYaqbtirw4CfcUNN1OUoICjxkeVyDw=="
+  "publishedAt": "2026-11-29T17:20:53.116Z",
+  "notes": "CodeType 2.4.0: full English course content and English line notes; app UI languages zh-CN/zh-TW/en/ja/ko; global folded-C icon",
+  "url": "https://github.com/zhongyihang172-maker/codetype/releases/download/v2.4.0/CodeType-2.4.0-win-x64-setup.exe",
+  "sha256": "7dc0b6ddd4ad66f51507130285c879cae759f02f1db2431accb068eef6558f6c",
+  "size": 112648228,
+  "signature": "7UBZeM8AjejHwZ6BSxahfl84mtkM4E3lkLCBvBVKkQLRogCml/0lKSAG/flPcYCxUIfL46n4VfJsAbpwuaymCA=="
 }
